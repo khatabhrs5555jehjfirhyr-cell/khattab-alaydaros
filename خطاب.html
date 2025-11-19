@@ -1,0 +1,112 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>خطاب العيدروس</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#f7fbff;--card:#ffffff;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Tahoma, Arial, sans-serif;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,var(--accent),#0a9bd6);color:#fff;padding:36px 18px;text-align:center}
+    .container{max-width:980px;margin:20px auto;padding:0 16px}
+    h1{margin:0;font-size:28px;letter-spacing:0.5px}
+    p.lead{margin:12px 0 0;color:rgba(255,255,255,0.95)}.card{background:var(--card);border-radius:12px;box-shadow:0 6px 22px rgba(10,10,10,0.06);padding:20px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 320px}}
+
+.avatar{width:96px;height:96px;border-radius:12px;overflow:hidden;display:inline-block;margin-left:12px}
+.avatar img{width:100%;height:100%;object-fit:cover}
+
+.title-row{display:flex;align-items:center;justify-content:flex-start}
+.meta{color:var(--muted);font-size:14px}
+
+footer{padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+/* simple button */
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+
+/* contact form */
+form input, form textarea{width:100%;padding:10px;border:1px solid #e6eef8;border-radius:8px;margin-top:8px}
+form label{display:block;margin-top:10px;font-weight:600}
+
+/* hero image placeholder */
+.hero{height:250px; width:300px; border-radius:10px;background:linear-gradient(180deg,rgba(11,116,222,0.12),rgba(10,155,214,0.06));/*display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700*/}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>خطاب العيدروس</h1>
+      <p class="lead">موقع بسيط لعرض نبذة وطرق التواصل.</p>
+    </div>
+  </header>  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <div class="title-row">
+          <div class="avatar" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><rect width='100%25' height='100%25' fill='%230b74de'/><text x='50%25' y='55%25' font-size='72' text-anchor='middle' fill='white' font-family='Tahoma, Arial'>خطاب</text></svg>" alt="شعار">
+          </div>
+          <div>
+            <h2 style="margin:0 0 6px">مرحبًا — أنا خطاب العيدروس</h2>
+            <div class="meta">كاتِب | مُتحدّث | مهتم بالثقافة والمجتمع</div>
+          </div>
+        </div><div style="margin-top:14px">
+      <div class="hero">صورة شخصية / غلاف
+         <img src="00000/kh.jpg" width="200px" height="250px">
+      </div>
+    </div>
+
+    <h3 style="margin-top:16px">نبذة</h3>
+    <p>هذا نص تجريبي قصير يقدّم نبذة عن خطاب العيدروس: مناهج، اهتمامات، أو رسائل مختصرة يود مشاركتها مع الزوار. يمكنك تعديل النص بسهولة.</p>
+
+    <h3>أحدث المقالات</h3>
+    <ul style="padding-left:18px;margin-top:8px">
+      <li>مقال نموذجي عن الثقافة المحلية</li>
+      <li>تأملات قصيرة حول المجتمع</li>
+      <li>مشروعات وفعاليات قادمة</li>
+    </ul>
+
+  </section>
+
+  <aside>
+    <div class="card">
+      <h3 style="margin-top:0">تواصل معي</h3>
+      <p class="meta">إذا رغبت بالتواصل السريع، املأ النموذج أدناه أو استخدم الوسائل المذكورة.</p>
+      <form onsubmit="event.preventDefault();alert('تم إرسال الرسالة (محاكاة) — يمكنك ربط النموذج بخادم لاحقاً.');this.reset();">
+        <label for="name">الاسم</label>
+        <input id="name" name="name" placeholder="اسمك" required>
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="message">الرسالة</label>
+        <textarea id="message" name="message" rows="4" placeholder="أكتب رسالتك هنا" required></textarea>
+        <div style="margin-top:10px;text-align:center">
+          <button class="btn" type="submit">أرسل</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h4 style="margin:0 0 8px">معلومة سريعة</h4>
+      <p class="meta" style="margin:0">البريد: <a href="mailto:info@example.com">info@example.com</a></p>
+      <p class="meta" style="margin:8px 0 0">هاتف: +967 7X XXX XXXX</p>
+    </div>
+  </aside>
+
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">رسالة قصيرة</h3>
+  <p>أهلاً بزوار الموقع — هذا القسم مخصص لرسالة ترحيبية أو خطاب موجز يمكن أن يظهر للزائرين عند دخولهم.</p>
+  <p style="margin-top:12px"><a class="btn" href="#">اقرأ المزيد</a></p>
+</div>
+
+  </main>  <footer>
+    <div class="container">
+      © <span id="year"></span> خطاب العيدروس — كل الحقوق محفوظة
+    </div>
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
